@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800">
+  <rect width="360" height="800" fill="#fff"/>
+  <rect x="12" y="24" width="336" height="752" rx="20" fill="#f7f7f7" stroke="#e7e7e7"/>
+  <text x="180" y="86" font-family="Arial" font-size="20" fill="#444" text-anchor="middle">Welcome back</text>
+  <g transform="translate(36,130)">
+    <rect x="0" y="0" width="288" height="44" rx="6" fill="#eee"/>
+    <text x="12" y="28" font-family="Arial" font-size="12" fill="#888">Email</text>
+    <rect x="0" y="70" width="288" height="44" rx="6" fill="#eee"/>
+    <text x="12" y="98" font-family="Arial" font-size="12" fill="#888">Password</text>
+    <rect x="0" y="140" width="288" height="44" rx="6" fill="#dcdcdc"/>
+    <text x="144" y="170" font-family="Arial" font-size="15" fill="#333" text-anchor="middle">Login</text>
+    <rect x="0" y="198" width="288" height="36" rx="6" fill="#efefef"/>
+    <text x="144" y="224" font-family="Arial" font-size="13" fill="#666" text-anchor="middle">Register</text>
+  </g>
+</svg>

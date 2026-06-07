@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800">
+  <rect width="360" height="800" fill="#fff"/>
+  <rect x="12" y="16" width="336" height="768" rx="20" fill="#fafafa" stroke="#eee"/>
+  <text x="180" y="60" font-family="Arial" font-size="18" fill="#333" text-anchor="middle">Notifications</text>
+  <g transform="translate(24,100)">
+    <rect width="312" height="72" rx="10" fill="#f2f2f2"/>
+    <text x="16" y="26" font-family="Arial" font-size="13" fill="#555">Event reminder • Tomorrow 10:00 AM</text>
+    <text x="16" y="46" font-family="Arial" font-size="12" fill="#888">Hackathon starts in 24 hours</text>
+  </g>
+  <g transform="translate(24,186)">
+    <rect width="312" height="72" rx="10" fill="#f7f7f7"/>
+    <text x="16" y="26" font-family="Arial" font-size="13" fill="#555">Task updated • Design poster</text>
+    <text x="16" y="46" font-family="Arial" font-size="12" fill="#888">Assigned to you by Alex</text>
+  </g>
+  <g transform="translate(24,272)">
+    <rect width="312" height="72" rx="10" fill="#f7f7f7"/>
+    <text x="16" y="26" font-family="Arial" font-size="13" fill="#555">Team activity • New comment</text>
+    <text x="16" y="46" font-family="Arial" font-size="12" fill="#888">"Looks good" — Maya</text>
+  </g>
+</svg>

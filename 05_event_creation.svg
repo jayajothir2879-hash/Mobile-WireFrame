@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800">
+  <rect width="360" height="800" fill="#fff"/>
+  <rect x="12" y="18" width="336" height="764" rx="18" fill="#fafafa" stroke="#eee"/>
+  <text x="180" y="62" font-family="Arial" font-size="18" fill="#333" text-anchor="middle">Create Event</text>
+  <g transform="translate(28,100)">
+    <rect width="304" height="44" rx="6" fill="#efefef"/>
+    <text x="12" y="30" font-family="Arial" font-size="12" fill="#888">Event title</text>
+    <rect y="66" width="304" height="44" rx="6" fill="#efefef"/>
+    <text x="12" y="92" font-family="Arial" font-size="12" fill="#888">Date & time</text>
+    <rect y="132" width="304" height="120" rx="6" fill="#f3f3f3"/>
+    <text x="12" y="160" font-family="Arial" font-size="12" fill="#888">Description</text>
+    <rect y="266" width="304" height="44" rx="6" fill="#f0f0f0"/>
+    <text x="12" y="292" font-family="Arial" font-size="12" fill="#888">Select team members</text>
+    <rect x="0" y="320" width="304" height="44" rx="8" fill="#dcdcdc"/>
+    <text x="152" y="348" font-family="Arial" font-size="15" fill="#222" text-anchor="middle">Create Event</text>
+  </g>
+</svg>
